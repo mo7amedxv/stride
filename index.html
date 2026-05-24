@@ -27,14 +27,15 @@
         display: block;
         max-width: 100%;
       }
-
       header {
+        background: #fff;
+        padding: 20px 5%;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+      header .container {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 20px 5%;
-        background: #fff;
-        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
       }
 
       .logo {
@@ -181,7 +182,11 @@
         font-size: 3.5rem;
         margin-bottom: 10px;
       }
-
+      @media (min-width: 2500px) {
+        h1 {
+          font-size: 5rem !important
+        }
+      }
       .hero p {
         color: #666;
         margin-bottom: 20px;
@@ -197,12 +202,12 @@
       }
 
       .cta1 {
-        background: #333;
+        background: #ff5722;
         color: white;
       }
 
       .cta1:hover {
-        background: #000;
+        background: #e64a19;
       }
 
       .cta2 {
@@ -229,6 +234,9 @@
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
         gap: 30px;
+        max-width: 1440px;
+        padding-inline: 1rem;
+        margin-inline: auto;
       }
 
       .card {
@@ -502,21 +510,23 @@
   </head>
   <body>
     <header>
-      <a href="#" class="logo">Strid<span>e</span></a>
-      <input type="checkbox" id="menu-toggle" />
-      <label for="menu-toggle" class="menu-icon">
-        <span></span>
-        <span></span>
-        <span></span>
-      </label>
+      <div class="container">
+        <a href="#" class="logo">Strid<span>e</span></a>
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
 
-      <ul class="nav-menu">
-        <li><a class="nav-link" href="#">Home</a></li>
-        <li><a class="nav-link" href="#">Shop</a></li>
-        <li><a class="nav-link" href="#categories">Categories</a></li>
-        <li><a class="nav-link" href="#">Sales</a></li>
-        <li><a class="nav-link" href="#">Contact</a></li>
-      </ul>
+        <ul class="nav-menu">
+          <li><a class="nav-link" href="#">Home</a></li>
+          <li><a class="nav-link" href="#">Shop</a></li>
+          <li><a class="nav-link" href="#categories">Categories</a></li>
+          <li><a class="nav-link" href="#">Sales</a></li>
+          <li><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
     </header>
 
     <main>
@@ -662,13 +672,24 @@
           <h4>Follow Us</h4>
           <ul>
             <li>
-              <a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a>
+              <a href="https://www.facebook.com/mohamed.hatem.602328"
+                ><i class="fa-brands fa-facebook"></i> Facebook</a
+              >
             </li>
             <li>
-              <a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a>
+              <a href="https://www.instagram.com/mohamedxv10/"
+                ><i class="fa-brands fa-instagram"></i> Instagram</a
+              >
             </li>
             <li>
-              <a href="#"><i class="fa-brands fa-twitter"></i> Twitter</a>
+              <a href="https://x.com/Mohamed04874347"
+                ><i class="fa-brands fa-twitter"></i> Twitter</a
+              >
+            </li>
+            <li>
+              <a href="https://github.com/mo7amedxv"
+                ><i class="fa-brands fa-github"></i> Github</a
+              >
             </li>
           </ul>
         </div>
